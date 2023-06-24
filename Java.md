@@ -11,3 +11,15 @@
 * [Flow of program](https://www.youtube.com/watch?v=lhELGQAV4gg&list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ&index=7)
 *  [ Java Architecture and Installation   ](https://www.youtube.com/watch?v=4EP8YzcN0hQ&list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ&index=7)
 *  [I/O, Debugging and Datatypes](https://www.youtube.com/watch?v=TAtrPoaJ7gc&list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ&index=9)
+* * [Command line arguments](https://www.youtube.com/watch?v=Up17-azeuyE&list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5&index=13)
+* * [Literals](https://www.youtube.com/watch?v=va3xGHeYD9E&list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5&index=41)
+* *  [Literals (for hindi speakers) ](https://www.youtube.com/watch?v=b2VJmyarV3I&list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q&index=5)
+* Conditional statements
+* * [Conditionals and Loops   ](https://www.youtube.com/watch?v=ldYLYRNaucM&list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ&index=9)
+* * [Switch Case  ](https://www.youtube.com/watch?v=mA23x39DjbI&list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ&index=10 )
+* * [ Conditional Statements (for hindi speakers)    ](https://www.youtube.com/watch?v=I5srDu75h_M&list=PLfqMhTWNBTe3LtFWcvwpqTkUSlB32kJop&index=3)
+
+
+
+
+
