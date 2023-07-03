@@ -18,6 +18,8 @@
 * * [Conditionals and Loops   ](https://www.youtube.com/watch?v=ldYLYRNaucM&list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ&index=9)
 * * [Switch Case  ](https://www.youtube.com/watch?v=mA23x39DjbI&list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ&index=10 )
 * * [ Conditional Statements (for hindi speakers)    ](https://www.youtube.com/watch?v=I5srDu75h_M&list=PLfqMhTWNBTe3LtFWcvwpqTkUSlB32kJop&index=3)
+*  [Functions / Methods](https://www.youtube.com/watch?v=vvanI8NRlSI&t=4469s)
+* * [Practice problems on Functions](https://www.youtube.com/watch?v=pFPZ83mgH00&list=PLfqMhTWNBTe3LtFWcvwpqTkUSlB32kJop&index=8)
 
 
 
