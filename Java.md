@@ -20,6 +20,8 @@
 * * [ Conditional Statements (for hindi speakers)    ](https://www.youtube.com/watch?v=I5srDu75h_M&list=PLfqMhTWNBTe3LtFWcvwpqTkUSlB32kJop&index=3)
 *  [Functions / Methods](https://www.youtube.com/watch?v=vvanI8NRlSI&t=4469s)
 * * [Practice problems on Functions](https://www.youtube.com/watch?v=pFPZ83mgH00&list=PLfqMhTWNBTe3LtFWcvwpqTkUSlB32kJop&index=8)
+*  [Identifiers ](https://www.youtube.com/watch?v=1C9f4mqDDlY&list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5&index=22)
+*  [Scanner class in Java](https://www.youtube.com/watch?v=huZ1neRqNho&list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5&index=37)
 
 
 
